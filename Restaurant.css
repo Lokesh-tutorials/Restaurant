@@ -1,0 +1,255 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    height: 75px;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 2px 2px 2px gray;
+    display: flex;
+}
+
+.logo-1 {
+    height: 100%;
+    width: 40%;
+    display: flex;
+    align-items: center;
+    padding-left: 35px;
+}
+
+.icons {
+    height: 100%;
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+ul>li,a {
+    font-size: 20px;
+    font-family: sans-serif;
+    list-style-type: none;
+    text-decoration: none;
+    
+}
+
+.header {
+
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url("https://img.freepik.com/premium-photo/food-background-black-herbs-spices-utensil-top-view-with-space-text_1040174-349.jpg?semt=ais_hybrid&w=740&q=80");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+
+.header>img {
+    border-radius: 50%;
+    margin-top: 10px;
+    padding-right: 20px;
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    margin-left: 300px;
+    gap: 5px;
+}
+
+.home>h1 {
+    font-size: 45px;
+    color: whitesmoke;
+    text-align: center;
+}
+
+.home>p {
+    font-size: 27px;
+    color: cornsilk;
+    text-align: center;
+
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    background-color: blanchedalmond;
+}
+
+.about>img {
+    padding: 20px 0 20px 20px;
+    border-radius: 10%;
+}
+
+.about-1>h1 {
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.about-1>p {
+    font-family: sans-serif;
+    text-align: justify;
+    padding: 5px 40px 40px 40px;
+}
+
+.Menu {
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 28px;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(148, 85, 3);
+}
+
+.Menu>.image-1 {
+    height: 400px;
+    width: 300px;
+    background-color: whitesmoke;
+    box-shadow: 0 0 5px 5px gray;
+}
+
+.image-1>figcaption {
+    text-align: center;
+    color: rgb(253, 174, 4);
+    font-family: sans-serif;
+    font-size: 20px;
+    padding-top: 8px;
+    font-weight: bolder;
+}
+
+.image-1>p {
+    text-align: center;
+    padding: 9px;
+}
+
+.image-1>strong {
+    padding: 107px;
+}
+
+.star {
+    padding: 5px 0 0 90px;
+}
+
+.star>i {
+    color: gold;
+}
+
+.image-1>button {
+    height: auto;
+
+    width: 45%;
+    background-color: black;
+    font-family: sans-serif;
+    font-size: 16px;
+    padding: 5px;
+    margin: 7px 0 5px 75px;
+    color: white;
+}
+
+
+.photos {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 25px;
+
+}
+
+.gallery>h1 {
+    text-align: center;
+
+}
+
+.Footer{
+    height: 400px;
+    width: 100%;
+    background-color: burlywood;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.footer-container{
+    height: 300px;
+    width: 90%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.name1{
+    height: 250px;
+    width: 18%;
+    padding-top: 15px;
+
+}
+.name1>h3{
+    text-align: center;
+    color: rgb(238, 138, 7);
+    font-size: 30px;
+    font-weight: 600;
+    padding: 20px;
+}
+.name11{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    font-family: sans-serif;
+    padding: 2px 0 5px 18px;
+    gap: 18px;
+}
+.name11>i{
+    color: rgb(238, 138, 7);
+    font-size: large;
+}
+.name11>p{
+    font-size: 15px;
+    font-weight: 600;
+    font-family: cursive;
+}
+
+.name2{
+    height: 250px;
+    width: 18%;
+    padding-top: 15px;
+}
+.name2>h3{
+   padding-top: 25px;
+   font-family: sans-serif;
+       font-size: 22px;
+    
+
+}
+.items1{
+    display: flex;
+    flex-direction: column;
+    padding-top: 26px;
+    gap: 18px;
+}
+.items1>li{
+        font-size: 15px;
+    font-weight: 600;
+    font-family: cursive;
+}
+
+.items2{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding-top: 26px;
+}
+
+
+
+
